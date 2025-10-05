@@ -1,0 +1,1 @@
+export default function App(){return <div style={{padding:20}}>Milka Inline listo. Abrí /kitchen para la cocina. Agregaremos Supabase después.</div>}
